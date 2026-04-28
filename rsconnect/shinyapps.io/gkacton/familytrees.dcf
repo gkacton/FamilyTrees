@@ -1,0 +1,13 @@
+name: familytrees
+title:
+username: gkacton
+account: gkacton
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17246691
+bundleId: 11919304
+url: https://gkacton.shinyapps.io/familytrees/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: allOneFamily.csv|MorrisFamily.csv|Vanderbilts_TGA.csv

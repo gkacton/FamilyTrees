@@ -1,0 +1,14 @@
+personID,dadID,momID,sex,spouseID,notes
+Cornelius Vanderbilt II,William Henry Vanderbilt,Maria Louisa Kissam,M,Alice Claypoole Gwynne
+William Henry Vanderbilt,Cornelius Vanderbilt,Sophia Johnson,M,Maria Louisa Kissam
+Maria Louisa Kissam,NA,NA,F,William Henry Vanderbilt
+Alice Claypoole Gwynne,NA,NA,F,Cornelius Vanderbilt II
+Cornelius Vanderbilt,NA,NA,M,Sophia Johnson
+Sophia Johnson,NA,NA,F,Cornelius Vanderbilt
+William Henry Vanderbilt II,Cornelius Vanderbilt II,Alice Claypoole Gwynne,M,NA
+Alice Gwynne Vanderbilt,Cornelius Vanderbilt II,Alice Claypoole Gwynne,F,NA
+Cornelius Vanderbilt III,Cornelius Vanderbilt II,Alice Claypoole Gwynne,M,NA
+Gertrude Vanderbilt,Cornelius Vanderbilt II,Alice Claypoole Gwynne,F,NA
+Alfred Gwynne Vanderbilt,Cornelius Vanderbilt II,Alice Claypoole Gwynne,M,NA
+Reginald Claypoole Vanderbilt,Cornelius Vanderbilt II,Alice Claypoole Gwynne,M,NA
+Gladys Moore Vanderbilt,Cornelius Vanderbilt II,Alice Claypoole Gwynne,F,NA
